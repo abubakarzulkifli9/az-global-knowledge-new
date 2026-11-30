@@ -1,0 +1,15 @@
+{
+  "name": "az-global-knowledge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "db:create": "wrangler d1 create az-global-knowledge-members",
+    "db:migrate:remote": "wrangler d1 migrations apply az-global-knowledge-members --remote",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
